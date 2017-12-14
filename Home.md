@@ -1,3 +1,4 @@
-Welcome to the icaro wiki!
+Welcome to the Icaro wiki!
 
 
+[[Captive-portal]]
