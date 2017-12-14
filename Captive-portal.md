@@ -1,4 +1,4 @@
-**THIS IS A STUB**
+## THIS IS ONLY A DRAFT
 
 Open url with these params
 - http://hstest.neth.eu/hotspot/captive?digest=md5(secret+caef9b53-9923-4f0c-9407-5169c931f6a2)&uuid=caef9b53-9923-4f0c-9407-5169c931f6a2
