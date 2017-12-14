@@ -6,3 +6,5 @@ Current pages:
 
 - [[Abstract Nethesis workflow]]
 - [[Captive portal]] (Technical)
+
+- [[Old doc]]
