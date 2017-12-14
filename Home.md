@@ -1,4 +1,8 @@
-Welcome to the Icaro wiki!
+Icar temporary documentation.
+When a document is stable enough, it will be added to the git repository.
 
 
-[[Captive portal]]
+Current pages:
+
+- [[Abstract Nethesis workflow]]
+- [[Captive portal]] (Technical)
