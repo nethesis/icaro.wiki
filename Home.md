@@ -7,4 +7,4 @@ Current pages:
 - [[Abstract Nethesis workflow]]
 - [[Captive portal]] (Technical)
 - [[AAA protocol]]
-- [[Future enhancement]]
+- [[Future enhancements]]
